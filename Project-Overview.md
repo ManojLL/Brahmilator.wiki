@@ -18,16 +18,16 @@ Whenever consumer takes a picture from the mobile camera, first it goes through 
 4. Opening
 5. Closing
 
-## Character Segmentating Module
+## Character Segmentation Module
 
--Segment lines of Brahmi characters in given image 
+Segment lines of Brahmi characters in a given image 
 using horizontal projection
 
--Separate each character of each line by cropping on the
+Separate each character of each line by cropping on the
 drawn contour around the character
 
--All segmented images are sent to the classification model
-to be classified.
+All segmented images are sent to the classification model
+to be classified
 
 
 ## Classification Module
