@@ -20,15 +20,8 @@ Whenever consumer takes a picture from the mobile camera, first it goes through 
 
 ## Character Segmentation Module
 
-Segment lines of Brahmi characters in a given image 
-using horizontal projection
-
-Separate each character of each line by cropping on the
-drawn contour around the character
-
-All segmented images are sent to the classification model
-to be classified
-
+Segment lines of Brahmi characters in a given image using horizontal projection then Separate each character of each line by cropping on the
+drawn contour around the character. This process functions in the back-end and does not interact with the front-end at all. All segmented images are sent to the classification model to be classified.
 
 ## Classification Module
 
